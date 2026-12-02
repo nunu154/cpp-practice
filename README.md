@@ -7,4 +7,4 @@ This repository contains my C++ practice programs.
 - Data Types
 - Functions
 - Object-Oriented Programming
-Learning Git Pull command.
+- Learning Git Pull command.
