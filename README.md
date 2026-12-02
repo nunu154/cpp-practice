@@ -1,2 +1,9 @@
-# cpp-practice
-My C++ practice programs
+# C++ Practice
+
+This repository contains my C++ practice programs.
+
+## Topics
+- Variables
+- Data Types
+- Functions
+- Object-Oriented Programming
